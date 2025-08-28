@@ -1,0 +1,100 @@
+#maindiv{
+    height: 1200px;
+    width: 100%;   
+}
+
+#filter{
+    height: 460px;
+    width: 15%;
+    border: 2px solid rgb(25, 200, 45);
+    float: left;
+}
+
+#maincontent{
+    height: 1200px;
+    width: 84%;
+    float: left;
+    margin-left: 1%;
+}
+
+.firstdiv{
+    height: 440px;
+    width: 100%;
+    margin-top: 45px;
+}
+
+#boxhead{
+    font-size: 25px;
+    font-weight: bold;
+    color:black;
+    margin-left: 3%;
+}
+
+#mainboxtype1{
+    height: 367px;
+    width: 15%;
+    margin-top: 17px;
+    float: left;
+    margin-left: 1%;
+}
+
+#subbox1{
+    height: 245px;
+    width: 100%;
+    background-color:#f9f9f9;
+}
+
+#subbox1 > img{
+    height: 242px;
+    width: 100%;
+}
+  
+#subbox2{
+    height: 115px;
+    width: 100%;
+} 
+
+.price-symbol{
+    margin-top: auto;
+    font-size: 14px;
+    position: absolute;
+}
+
+.price{
+    font-size: 20px;
+    margin-left: 4%;
+    margin-right: 2%;
+}
+
+.price-cut{
+    margin-right: 6px;
+    margin-bottom: 0px !important;
+    white-space: nowrap;
+    overflow: visible;
+}
+
+.cutting-price{
+    font-size: 12px!important;
+    line-height: 16px!important;
+}
+
+.main-contain-of-box{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#star-icon{
+    font-size: 16px;
+    color: orange;
+}
+
+#star-number{
+    font-size: 13px;
+    color: rgb(3, 3, 3);
+    position: absolute;
+}
+
+.filterbox{
+    font-weight: bold;
+    font-size: 20px;
+}
